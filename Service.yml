@@ -1,9 +1,0 @@
-apiVersion: v1
-kind: Secret
-metadata:
-  name: mysql-secret
-  namespace: petclinic
-type: Opaque
-data:
-  MYSQL_ROOT_PASSWORD: petclinic
-  MYSQL_DATABASE: petclinic
